@@ -4,6 +4,6 @@
   "version": "1.3.0",
   "minAppVersion": "1.5.0",
   "description": "Automatically colors German and English sentences in Reading View and Live Preview, including list items.",
-  "author": "Local",
+  "author": "CuriousSynapse",
   "isDesktopOnly": false
 }
